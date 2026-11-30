@@ -208,5 +208,8 @@
     }
   },
   "scheduled_at": "2026-10-12T10:00:32.287Z",
-  "published_at": "2026-10-12T15:49:02.394Z"
+  "published_at": "2026-10-12T15:49:02.394Z",
+  "thread_published": true,
+  "thread_url": "https://www.threads.com/@njob_blogosu/post/DgXeIw7IDTq",
+  "thread_published_at": "2026-11-30T22:05:43+09:00"
 }
