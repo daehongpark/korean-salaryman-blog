@@ -2,81 +2,81 @@
   "gov24_bulk": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:50.441310+09:00"
+    "last_checked": "2026-12-03T03:26:02.307329+09:00"
   },
   "gemini_api": {
-    "consecutive_fail": 100,
+    "consecutive_fail": 104,
     "last_status": "FAIL:402",
-    "last_checked": "2026-12-01T21:05:52.046477+09:00"
+    "last_checked": "2026-12-03T03:26:04.103983+09:00"
   },
   "deal_feed": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:51.947522+09:00"
+    "last_checked": "2026-12-03T03:26:03.998084+09:00"
   },
   "gov24_detail": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:58.586962+09:00"
+    "last_checked": "2026-12-03T03:26:14.755318+09:00"
   },
   "news:trending:보건복지부": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:02.026617+09:00"
+    "last_checked": "2026-12-03T03:25:12.749419+09:00"
   },
   "news:trending:여성가족부": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:02.200162+09:00"
+    "last_checked": "2026-12-03T03:25:12.937517+09:00"
   },
   "news:trending:저출산고령사회위": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:02.413991+09:00"
+    "last_checked": "2026-12-03T03:25:13.171850+09:00"
   },
   "news:money:국세청": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:02.722169+09:00"
+    "last_checked": "2026-12-03T03:25:13.527080+09:00"
   },
   "news:money:고용노동부": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:03.089751+09:00"
+    "last_checked": "2026-12-03T03:25:13.972771+09:00"
   },
   "news:money:금융위": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:03.390793+09:00"
+    "last_checked": "2026-12-03T03:25:14.380105+09:00"
   },
   "news:money:기획재정부": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:03.598566+09:00"
+    "last_checked": "2026-12-03T03:25:14.610714+09:00"
   },
   "news:money:지원금뉴스": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:03.924066+09:00"
+    "last_checked": "2026-12-03T03:25:15.138906+09:00"
   },
   "news:realestate:국토교통부": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:04.324369+09:00"
+    "last_checked": "2026-12-03T03:25:15.520880+09:00"
   },
   "news:realestate:금융위": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:04.499062+09:00"
+    "last_checked": "2026-12-03T03:25:15.740172+09:00"
   },
   "news:realestate:부동산뉴스": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:04.848322+09:00"
+    "last_checked": "2026-12-03T03:25:16.110701+09:00"
   },
   "deal_page_fetch": {
     "consecutive_fail": 0,
     "last_status": "OK",
-    "last_checked": "2026-12-01T21:05:53.653559+09:00"
+    "last_checked": "2026-12-03T03:26:06.444972+09:00"
   }
 }
